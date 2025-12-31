@@ -1,0 +1,8 @@
+[phases.setup]
+pkgs = ["python310", "ffmpeg", "gcc"]
+
+[phases.install]
+cmds = ["pip install -r requirements.txt"]
+
+[start]
+cmd = "python api.py"
